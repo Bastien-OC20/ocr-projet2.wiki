@@ -8,9 +8,8 @@ Dans le dossier .git du projet se trouve un dossier hook. Pour mon Projet, j'ai 
  ## prepare-commit-msg 
 (permet de definir le template de message utiliser via git commit) :
 
-***
 
-`#!/bin/sh`
+#!/bin/sh
 
 `if [ -z  ]`
 `then`
