@@ -10,9 +10,7 @@ Dans le dossier .git du projet se trouve un dossier hook. Pour mon Projet, j'ai 
 
 
 `#!/bin/sh`
-
 `if [ -z  ]`
-
 `then`
 
    `echo > `
