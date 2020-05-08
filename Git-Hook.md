@@ -5,7 +5,10 @@ De cette manière nous pouvons automatiser et donc fiabiliser une partie du trav
 Dans mon cas, les hooks locaux n’ont pas une vocation de contrôle, mais plutôt de soutien.
 Dans le dossier .git du projet se trouve un dossier hook. Pour mon Projet, j'ai modifié 4 hooks :
 
- ## prepare-commit-msg (permet de definir le template de message utiliser via git commit) :
+ ## prepare-commit-msg 
+(permet de definir le template de message utiliser via git commit) :
+
+***
 
 `#!/bin/sh`
 
