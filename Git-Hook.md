@@ -9,11 +9,14 @@ Dans le dossier .git du projet se trouve un dossier hook. Pour mon Projet, j'ai 
 (permet de definir le template de message utiliser via git commit) :
 
 
-#!/bin/sh
+`#!/bin/sh`
 
 `if [ -z  ]`
+
 `then`
+
    `echo > `
+
    `echo "# Each commit message consists of a header, a body and a footer." >> `
    `echo "# Header format is of the following “<type>(<scope>): <subject>” (scope is optional)" >> `
    `echo "# exemple -> :build:(npm) update linter version"`
