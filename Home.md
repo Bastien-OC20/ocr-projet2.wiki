@@ -12,6 +12,7 @@ Il doit tenir compte de plusieurs critères:
 - **Assurer la conformité d'une page web aux standards HTML et CSS**  
 
 ## Installation links
+Cette page wiki guidera l'utilisateur à travers le processus d'installation de Git et GitHub et ouvrira les fichiers du projet.
 
 - **liens** : [Installation-de-Git-et-Visual-studio-code](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-de-Git-et-Visual-studio-code) 
 
