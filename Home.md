@@ -11,6 +11,6 @@ Il doit tenir compte de plusieurs critères:
 - **Adapter l'affichage d'un site web à des écrans de petite taille**
 - **Assurer la conformité d'une page web aux standards HTML et CSS**  
 
-## Installation de Git et Visual studio code  
+## Installation links
 
-liens: 
+- **liens** : [Installation-de-Git-et-Visual-studio-code](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-de-Git-et-Visual-studio-code) 
