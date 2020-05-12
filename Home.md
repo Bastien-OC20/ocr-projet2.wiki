@@ -9,4 +9,8 @@ Il doit tenir compte de plusieurs critères:
 - **Définir la structure d'une page web à partir d'une maquette**
 - **Utiliser un système de gestion de versions pour le suivi du projet et son hébergement**
 - **Adapter l'affichage d'un site web à des écrans de petite taille**
-- **Assurer la conformité d'une page web aux standards HTML et CSS**    
+- **Assurer la conformité d'une page web aux standards HTML et CSS**  
+
+## Installation de Git et Visual studio code  
+
+liens: 
