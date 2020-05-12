@@ -14,3 +14,7 @@ Il doit tenir compte de plusieurs critères:
 ## Installation links
 
 - **liens** : [Installation-de-Git-et-Visual-studio-code](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-de-Git-et-Visual-studio-code) 
+
+## Project-Management
+
+- **liens** : [Project-Management](https://github.com/Bastien-OC20/ocr-projet2/wiki/Project-Management) 
