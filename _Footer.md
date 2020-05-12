@@ -1,3 +1,3 @@
 ### Auteur
 
-BAstien-OC20 2020
+Bastien-OC20 2020
