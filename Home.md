@@ -17,5 +17,6 @@ Cette page wiki guidera l'utilisateur à travers le processus d'installation de 
 - **liens** : [Installation-de-Git-et-Visual-studio-code](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-de-Git-et-Visual-studio-code) 
 
 ## Project-Management
+Ce projet a été réalisé en Html5 et css3. Pour plus de facilité a gérer le "mobile first", j'ai choisi d'utiliser Bootstrap comme Framework pour gérer le responsive.
 
 - **liens** : [Project-Management](https://github.com/Bastien-OC20/ocr-projet2/wiki/Project-Management) 
