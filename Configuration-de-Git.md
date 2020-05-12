@@ -62,7 +62,7 @@ Avant d'ajouter, vérifiez vos clés ssh ou générez une nouvelle clé.
 
 Vous pouvez obtenir votre clé ssh en tapant ci-dessous.
 
-               cat .ssh/id_rsa.pub`
+               cat .ssh/id_rsa.pub
                # quelque chose comme ça
                ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC5uy0aRcQkRDwBK0c+MRw4lnVwQW9qYKtMRdjHdHUwPYqV9c8jax ....
 
