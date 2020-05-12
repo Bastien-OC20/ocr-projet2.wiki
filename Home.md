@@ -14,9 +14,15 @@ Il doit tenir compte de plusieurs critères:
 ## Installation links
 Cette page wiki guidera l'utilisateur à travers le processus d'installation de Git et GitHub et ouvrira les fichiers du projet.
 
-- **Liens** : [Installation-de-Git-et-Visual-studio-code](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-de-Git-et-Visual-studio-code) 
+- [**Installation-de-Git-et-Visual-studio-code**](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-de-Git-et-Visual-studio-code) 
+- [**Installation des alias**](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-des-alias)
+- [**Installation des Hooks**](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-des-hooks)
+- [**Installation des ssh key et gpg key**](https://github.com/Bastien-OC20/ocr-projet2/wiki/Installation-des-ssh-key-et-gpg-key)
+- [**Commandes courantes**](https://github.com/Bastien-OC20/ocr-projet2/wiki/Commandes-Courantes)
+- [**Mémento**](https://github.com/Bastien-OC20/ocr-projet2/wiki/M%C3%A9mento)
 
 ## Project-Management
 Ce projet a été réalisé en Html5 et css3. Pour plus de facilité a gérer le "mobile first", j'ai choisi d'utiliser Bootstrap comme Framework pour gérer le responsive.
 
-- **Liens** : [Project-Management](https://github.com/Bastien-OC20/ocr-projet2/wiki/Project-Management) 
+- [**Project-Management**](https://github.com/Bastien-OC20/ocr-projet2/wiki/Project-Management) 
+
