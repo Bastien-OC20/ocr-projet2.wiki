@@ -1,8 +1,8 @@
 # Introduction 
 
-Ce wiki est créer dans le cadre du projet de la formation de **Développeur Web d'OpenClassroom**.
+Ce wiki est crée dans le cadre du projet de la formation de **Développeur Web d'OpenClassroom**.
 Le projet doit aboutir sur la réalisation d'un curriculum vitae sous forme de page web.
-Il doit tenir compte de plusieurs critères: 
+Il doit tenir compte de plusieurs critéres: 
 
 - **Préparer des éléments graphiques et textuels à intégrer à une page web**
 - **Intégrer du contenu conformément à une maquette**
